@@ -27,6 +27,7 @@ jobs:
         run: |
           mkdir _site
           cp -r index.html impressum.html datenschutz.html favicon.svg css js fonts data _site/
+          for d in img video; do [ -d "$d" ] && cp -r "$d" _site/; done
           # Cache-Busting: GitHub Pages lässt Browser Dateien ca. 10 Minuten zwischenspeichern.
           # Mit der Commit-ID in der Adresse holen alle sofort die neue Fassung.
           V="${GITHUB_SHA::7}"
