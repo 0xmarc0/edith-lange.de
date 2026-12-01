@@ -29,6 +29,11 @@
     ).observe(hero);
   }
 
+  // Logo oben links sofort beim Scrollen zeigen
+  const bewegt = () => document.body.classList.toggle('bewegt', window.scrollY > 0);
+  window.addEventListener('scroll', bewegt, { passive: true });
+  bewegt();
+
   // Header-Video: bei „weniger Bewegung“ oder Datensparmodus nur das Standbild zeigen
   const video = document.getElementById('hero-video');
   if (video) {

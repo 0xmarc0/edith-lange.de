@@ -95,10 +95,10 @@ img { max-width: 100%; height: auto; display: block; }
   .kopf { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; }
   .kopf nav { grid-column: 2; }
   .kopf nav ul { column-gap: clamp(0.9rem, 2.4vw, 2rem); flex-wrap: nowrap; }
-  .kopf nav a { font-size: clamp(1.15rem, 2.5vw, 1.9rem); }
+  .kopf nav a { font-size: clamp(0.69rem, 1.5vw, 1.14rem); } /* 40 % kleiner als zuvor (1.15/2.5vw/1.9) */
   .wortmarke { grid-column: 1; justify-self: start; }
 }
-@media (max-width: 52rem) { body.scroll .wortmarke, body.innen .wortmarke { display: none; } }
+@media (max-width: 52rem) { body.scroll .wortmarke, body.innen .wortmarke, body.bewegt .wortmarke { display: none; } }
 
 /* Nach dem Video und auf Unterseiten: sandfarben */
 body.scroll .kopf, body.innen .kopf {
@@ -109,6 +109,9 @@ body.scroll .kopf, body.innen .kopf {
   backdrop-filter: blur(6px);
 }
 body.scroll .wortmarke, body.innen .wortmarke { display: block; }
+/* Logo erscheint schon beim ersten Scrollen; über dem Video weiß (ohne Invertierung) */
+body.bewegt .wortmarke { display: block; }
+body.bewegt:not(.scroll):not(.innen) .wortmarke img { filter: none; }
 body.scroll .kopf nav a:hover, body.innen .kopf nav a:hover { color: var(--magenta); }
 body.scroll .kopf :focus-visible, body.innen .kopf :focus-visible { outline-color: var(--tinte); }
 body.innen .kopf { position: static; backdrop-filter: none; }
