@@ -167,10 +167,12 @@ body.menue-offen .kopf :focus-visible { outline-color: var(--tinte); }
   background: var(--nacht); color: var(--weiss); overflow: hidden;
 }
 .hero video { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; }
+/* Verlauf über dem Video zum Test deaktiviert (03.12.2026)
 .hero::after {
   content: ""; position: absolute; inset: 0; z-index: -1;
   background: linear-gradient(rgb(8 12 28 / 0.5), rgb(8 12 28 / 0.2) 45%, rgb(8 12 28 / 0.55));
 }
+*/
 .hero-mitte { text-align: center; padding: 6rem 1.5rem 3rem; }
 .hero-mitte img { width: min(56vw, 15rem); height: auto; margin-inline: auto; }
 .logo-rahmen { display: inline-block; padding: 2.2rem clamp(1.6rem, 6vw, 4.5rem) 1.8rem; --l: 1.1rem; --d: 1.5px; }
