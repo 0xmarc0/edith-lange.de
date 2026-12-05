@@ -170,6 +170,7 @@ body.menue-offen .kopf :focus-visible { outline-color: var(--tinte); }
 */
 .hero-mitte { text-align: center; padding: 6rem 1.5rem 3rem; }
 .hero-mitte img { width: min(56vw, 15rem); height: auto; margin-inline: auto; }
+.logo-link { display: inline-block; }
 .logo-rahmen { display: inline-block; padding: 2.2rem clamp(1.6rem, 6vw, 4.5rem) 1.8rem; --l: 1.1rem; --d: 1.5px; }
 .hero-mitte p { margin-top: 0.9rem; font-size: 0.95rem; letter-spacing: 0.03em; }
 
