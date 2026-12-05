@@ -230,7 +230,7 @@ h2 {
 .fliesstext p + p { margin-top: 1.2rem; }
 .profil-grid { display: grid; gap: 2rem 3rem; }
 /* Profil: Text links, Bild rechts (mobil Bild oben) */
-@media (min-width: 48rem) { .profil-grid { grid-template-columns: 1fr minmax(0, 18rem); align-items: start; } .profil-grid .portrait { order: 2; } }
+@media (min-width: 48rem) { .profil-grid { grid-template-columns: 1fr minmax(0, 18rem); align-items: start; } .profil-grid .portrait { order: 2; margin-top: calc(clamp(2rem, 4.6vw, 2.9rem) * 1.08 + 1.75rem); /* auf Höhe des ersten Absatzes (h2-Zeile + Abstand) */ } }
 .portrait { width: 100%; max-width: 20rem; }
 
 .kontakt p { max-width: 36rem; }
