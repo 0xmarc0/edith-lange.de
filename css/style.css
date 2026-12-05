@@ -1,21 +1,9 @@
+/* Schrift wie auf der alten Wix-Seite: Avenir (auf Mac/iPhone/iPad vorinstalliert, wird nicht ausgeliefert).
+   Andere Geräte: Nunito Sans (SIL OFL, lokal, lateinischer Zeichensatz), Avenir sehr ähnlich. */
 @font-face {
-  font-family: "Newsreader";
-  src: url("../fonts/newsreader.woff2") format("woff2");
-  font-weight: 200 800;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Newsreader";
-  src: url("../fonts/newsreader-italic.woff2") format("woff2");
-  font-weight: 200 800;
-  font-style: italic;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Archivo";
-  src: url("../fonts/archivo.woff2") format("woff2");
-  font-weight: 100 900;
+  font-family: "Nunito Sans";
+  src: url("../fonts/nunito-sans.woff2") format("woff2");
+  font-weight: 200 1000;
   font-style: normal;
   font-display: swap;
 }
@@ -29,8 +17,10 @@
   --magenta: #C24891;
   --nacht: #0F1520;
   --weiss: #fff;
-  --serif: "Newsreader", Georgia, "Times New Roman", serif;
-  --sans: "Archivo", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --sans: "Avenir", "Avenir Next", "Nunito Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --serif: var(--sans); /* früher Newsreader; Überschriften jetzt fett statt Serife */
+  --leicht: 300;  /* Avenir Light (Wix: Fließtext) */
+  --fett: 800;    /* Avenir Heavy (Wix: Überschriften) */
   --rand: clamp(1.25rem, 5vw, 4rem);
   --breite: 58rem;
 }
@@ -42,6 +32,7 @@ body {
   background: var(--sand);
   color: var(--tinte);
   font-family: var(--sans);
+  font-weight: var(--leicht);
   font-size: 1.0625rem;
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
@@ -184,7 +175,7 @@ body.menue-offen .kopf :focus-visible { outline-color: var(--tinte); }
 }
 .inhalt + .inhalt { border-top: 1px solid var(--linie); }
 h2 {
-  font-family: var(--serif); font-weight: 500;
+  font-family: var(--serif); font-weight: var(--fett);
   font-size: clamp(2rem, 4.6vw, 2.9rem); line-height: 1.08; letter-spacing: -0.012em;
   margin-bottom: 1.75rem;
 }
@@ -193,7 +184,7 @@ h2 {
 @media (min-width: 48rem) { .portfolio-grid { grid-template-columns: 1.15fr 1fr; align-items: start; } }
 .felder { display: grid; gap: 1.5rem; }
 .felder dt, .paare dt {
-  font-family: var(--serif); font-style: italic; font-size: 1.45rem; line-height: 1.2; margin-bottom: 0.25rem;
+  font-family: var(--serif); font-weight: var(--fett); font-size: 1.25rem; line-height: 1.2; margin-bottom: 0.25rem;
 }
 .felder dd, .paare dd { color: var(--tinte-leise); }
 .portfolio-bild { width: 100%; }
@@ -201,13 +192,14 @@ h2 {
 .zitat {
   max-width: 36rem; margin: clamp(3rem, 7vw, 5rem) auto;
   text-align: center; color: var(--magenta);
-  font-family: var(--serif); font-style: italic;
+  font-family: var(--serif); font-weight: var(--leicht);
   font-size: clamp(1.5rem, 3.2vw, 2.1rem); line-height: 1.3;
 }
 
 .zwei { display: grid; gap: 1.5rem 3rem; grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr)); }
 .fliesstext-kurz p + p { margin-top: 1.1rem; }
-.fliesstext-kurz strong { font-weight: 650; }
+/* wie Wix: Zwischenüberschriften im Spirit-Abschnitt in Größe der dt, eigene Zeile */
+.fliesstext-kurz strong { display: block; font-weight: var(--fett); font-size: 1.25rem; line-height: 1.2; margin-bottom: 0.25rem; }
 
 .knoepfe { margin-top: 2.5rem; display: flex; flex-wrap: wrap; gap: 0.75rem; }
 .knopf {
@@ -222,7 +214,7 @@ h2 {
 .paare { display: grid; grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr)); gap: 2rem 3rem; }
 
 .fliesstext { max-width: 40rem; }
-.fliesstext p { font-family: var(--serif); font-size: 1.25rem; line-height: 1.65; }
+.fliesstext p { font-family: var(--serif); font-size: 1.2rem; line-height: 1.6; }
 .fliesstext p + p { margin-top: 1.2rem; }
 .profil-grid { display: grid; gap: 2rem 3rem; }
 @media (min-width: 48rem) { .profil-grid { grid-template-columns: minmax(0, 18rem) 1fr; align-items: start; } }
@@ -246,7 +238,7 @@ h2 {
 .banner::before { content: ""; position: absolute; inset: 0; z-index: -1; background: rgb(8 12 28 / 0.5); }
 .banner :focus-visible { outline-color: var(--weiss); }
 .banner-mitte { margin: auto; text-align: center; padding: 3rem 1rem 2rem; }
-.banner-titel { margin: 0; font-family: var(--serif); font-weight: 300; font-size: clamp(2.8rem, 7vw, 4.6rem); line-height: 1; letter-spacing: -0.01em; }
+.banner-titel { margin: 0; font-family: var(--serif); font-weight: var(--fett); font-size: clamp(2.8rem, 7vw, 4.6rem); line-height: 1; letter-spacing: -0.01em; }
 
 .abspielen {
   margin-top: 1.25rem; display: inline-flex; align-items: center; gap: 0.6rem;
