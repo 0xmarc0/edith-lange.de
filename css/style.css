@@ -207,7 +207,7 @@ h2 {
 /* wie Wix: Zwischenüberschriften im Spirit-Abschnitt in Größe der dt, eigene Zeile */
 .fliesstext-kurz strong { display: block; font-weight: var(--fett); font-size: 1.4rem; line-height: 1.2; margin-bottom: 0.25rem; }
 
-.knoepfe { margin-top: 2.5rem; display: flex; flex-wrap: wrap; gap: 0.75rem; }
+.knoepfe { margin-top: 1.25rem; display: flex; flex-wrap: wrap; gap: 0.75rem; }
 .knopf {
   font: inherit; font-weight: 500; line-height: 1.2;
   display: inline-block; text-decoration: none; cursor: pointer;
