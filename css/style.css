@@ -197,7 +197,8 @@ h2 {
 /* Fließtext überall gleich groß wie der Profiltext (Wunsch 05.12.) */
 .felder dd, .paare dd, .fliesstext-kurz p, .kontakt p:not(.mail) { font-size: 1.2rem; line-height: 1.45; }
 .felder dd, .paare dd { color: var(--tinte-leise); }
-.portfolio-bild { width: 100%; }
+.portfolio-bild { width: 100%; height: auto; display: block; }
+@media (min-width: 48rem) { video.portfolio-bild { max-width: 22rem; justify-self: center; } }
 
 .zitat {
   max-width: 36rem; margin: clamp(3rem, 7vw, 5rem) auto;
