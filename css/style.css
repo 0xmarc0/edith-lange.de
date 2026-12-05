@@ -198,7 +198,8 @@ h2 {
 
 .zwei { display: grid; gap: 1.5rem 3rem; grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr)); }
 .fliesstext-kurz p + p { margin-top: 1.1rem; }
-.fliesstext-kurz strong { font-weight: var(--fett); }
+/* wie Wix: Zwischenüberschriften im Spirit-Abschnitt in Größe der dt, eigene Zeile */
+.fliesstext-kurz strong { display: block; font-weight: var(--fett); font-size: 1.25rem; line-height: 1.2; margin-bottom: 0.25rem; }
 
 .knoepfe { margin-top: 2.5rem; display: flex; flex-wrap: wrap; gap: 0.75rem; }
 .knopf {
