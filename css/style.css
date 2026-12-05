@@ -198,7 +198,7 @@ h2 {
 .felder dd, .paare dd, .fliesstext-kurz p, .kontakt p:not(.mail) { font-size: 1.2rem; line-height: 1.45; }
 .felder dd, .paare dd { color: var(--tinte-leise); }
 .portfolio-bild { width: 100%; height: auto; display: block; }
-@media (min-width: 48rem) { video.portfolio-bild { max-width: 22rem; justify-self: center; } }
+@media (min-width: 48rem) { .portfolio-bild[src*="portrait-video-edith"] { max-width: 22rem; justify-self: center; } }
 
 .zitat {
   max-width: 36rem; margin: clamp(3rem, 7vw, 5rem) auto;
@@ -229,7 +229,8 @@ h2 {
 .fliesstext p { font-family: var(--serif); font-size: 1.2rem; line-height: 1.45; }
 .fliesstext p + p { margin-top: 1.2rem; }
 .profil-grid { display: grid; gap: 2rem 3rem; }
-@media (min-width: 48rem) { .profil-grid { grid-template-columns: minmax(0, 18rem) 1fr; align-items: start; } }
+/* Profil: Text links, Bild rechts (mobil Bild oben) */
+@media (min-width: 48rem) { .profil-grid { grid-template-columns: 1fr minmax(0, 18rem); align-items: start; } .profil-grid .portrait { order: 2; } }
 .portrait { width: 100%; max-width: 20rem; }
 
 .kontakt p { max-width: 36rem; }

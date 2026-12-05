@@ -34,11 +34,11 @@
   window.addEventListener('scroll', bewegt, { passive: true });
   bewegt();
 
-  // Header- und Portfolio-Video: bei „weniger Bewegung“ oder Datensparmodus nur das Standbild zeigen
+  // Header-Video: bei „weniger Bewegung“ oder Datensparmodus nur das Standbild zeigen
   const still =
     window.matchMedia('(prefers-reduced-motion: reduce)').matches ||
     (navigator.connection && navigator.connection.saveData);
-  ['hero-video', 'portfolio-video'].forEach((id) => {
+  ['hero-video'].forEach((id) => {
     const video = document.getElementById(id);
     if (video && still) {
       video.removeAttribute('autoplay');
