@@ -238,7 +238,7 @@ h2 {
   position: relative; isolation: isolate;
   min-height: clamp(26rem, 64vh, 38rem);
   display: flex; flex-direction: column;
-  background: var(--nacht) var(--banner) center / cover no-repeat;
+  background: var(--nacht) center / cover no-repeat; /* Bild per style-Attribut im HTML (Pfad relativ zur Seite, nicht zum CSS) */
   color: var(--weiss);
 }
 .banner::before { content: ""; position: absolute; inset: 0; z-index: -1; background: rgb(8 12 28 / 0.5); }
