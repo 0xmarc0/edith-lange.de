@@ -216,7 +216,9 @@ h2 {
 }
 .knopf:hover { background: var(--magenta); border-color: var(--magenta); color: var(--weiss); }
 
-.paare { display: grid; grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr)); gap: 2rem 3rem; }
+/* Leitplanken: zwei unabhängige Spalten, damit kurze Einträge keine Lücke erzeugen */
+.paare { display: grid; grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr)); gap: 2rem 3rem; align-items: start; }
+.paare dl { margin: 0; display: grid; gap: 2rem; }
 
 .fliesstext { max-width: 40rem; }
 .fliesstext p { font-family: var(--serif); font-size: 1.2rem; line-height: 1.45; }
