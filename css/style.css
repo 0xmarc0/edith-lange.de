@@ -38,7 +38,7 @@ body {
   font-family: var(--sans);
   font-weight: var(--leicht);
   font-size: 1.0625rem;
-  line-height: 1.6;
+  line-height: 1.4; /* wie Wix (1.4em) */
   -webkit-font-smoothing: antialiased;
 }
 a { color: inherit; text-underline-offset: 0.2em; }
@@ -218,7 +218,7 @@ h2 {
 .paare { display: grid; grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr)); gap: 2rem 3rem; }
 
 .fliesstext { max-width: 40rem; }
-.fliesstext p { font-family: var(--serif); font-size: 1.2rem; line-height: 1.6; }
+.fliesstext p { font-family: var(--serif); font-size: 1.2rem; line-height: 1.45; }
 .fliesstext p + p { margin-top: 1.2rem; }
 .profil-grid { display: grid; gap: 2rem 3rem; }
 @media (min-width: 48rem) { .profil-grid { grid-template-columns: minmax(0, 18rem) 1fr; align-items: start; } }
